@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.log
+assets/models/*.task
+assets/audio_cache/*.mp3
+screenshots/
+# Private landmarks & trained ML results
+/data/gestures/*.csv
+/assets/models/gesture_svm.joblib
+/reports/*.json
+/reports/*.csv
