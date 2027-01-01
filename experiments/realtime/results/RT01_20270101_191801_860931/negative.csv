@@ -1,0 +1,4 @@
+duration,elapsed_s,frames,numeric_events,control_events,events_per_min,complete
+0.5,60.01511959999334,901,1,6,0.99974807015142,True
+0.8,60.02366740000434,901,0,1,0.0,True
+1.2,60.05461189997732,901,0,7,0.0,True

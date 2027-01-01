@@ -1,0 +1,28 @@
+{
+  "participant": "RT01",
+  "repeats": 3,
+  "negative_seconds": 60,
+  "order": [
+    0.5,
+    0.8,
+    1.2
+  ],
+  "threshold": 0.55,
+  "effective_threshold": 0.55,
+  "min_frames": 4,
+  "release_seconds": 0.18,
+  "model": "D:\\Magister UB Filkom\\Mata Kuliah Kecerdasan Artificial\\FILKOM_Gesture_AI_SVM_MultiHand_Revisi\\filkom-gesture-info\\assets\\models\\gesture_svm.joblib",
+  "model_sha256": "12bdd3699b70baba7b128f795230e9bbdb93055652c500691c64d5756939b7f4",
+  "landmarker_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+  "sklearn": "1.9.1",
+  "opencv": "5.1.0",
+  "mediapipe": "0.10.35",
+  "resolution": [
+    960.0,
+    540.0
+  ],
+  "status": "complete",
+  "note": "Standalone recognition + stabilization + controller, no Qt rendering or audio. Cue-to-event includes human reaction; negative numeric events are potential menu activations, not actual UI activations."
+}
